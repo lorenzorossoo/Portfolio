@@ -1,17 +1,56 @@
 <!DOCTYPE html>
 <html lang="it"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#141214">
-<title>{{ page.title | escape }}{% if page.title %} | {% endif %}Rouge Lab</title>
-<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | escape }}">
+{% capture page_title %}{% if page.seo_title %}{{ page.seo_title }}{% elsif page.title %}{{ page.title }} | Rouge Lab{% else %}Rouge Lab{% endif %}{% endcapture %}{% assign page_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | escape %}
+<title>{{ page_title | escape }}</title>
+<meta name="description" content="{{ page_description }}">
 {% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="preload" href="{{ '/assets/fonts/Inter-Variable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/style.css' | relative_url }}"><link rel="stylesheet" href="{{ '/fonts.css' | relative_url }}">
-<link rel="icon" href="{{ '/assets/homePage/favicon.jpg' | relative_url }}">
-<meta property="og:site_name" content="Rouge Lab"><meta property="og:title" content="{{ page.title | default: site.title | escape }} | Rouge Lab">
-<meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | escape }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/homePage/favicon-32.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/homePage/favicon-192.png' | relative_url }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/homePage/apple-touch-icon.png' | relative_url }}">
+<meta property="og:site_name" content="Rouge Lab"><meta property="og:title" content="{{ page_title | escape }}"><meta property="og:locale" content="it_IT">
+<meta property="og:description" content="{{ page_description }}">
 <meta property="og:image" content="{{ '/assets/homePage/logo.jpg' | absolute_url }}"><meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ '/assets/homePage/logo.jpg' | absolute_url }}"><meta name="author" content="Lorenzo Rosso">
+{% if page.url == '/' %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "{{ '/' | absolute_url }}#rougelab",
+  "name": "Rouge Lab",
+  "description": "{{ site.description }}",
+  "url": "{{ '/' | absolute_url }}",
+  "logo": "{{ '/assets/homePage/logo.jpg' | absolute_url }}",
+  "image": "{{ '/assets/homePage/imgSport.JPG' | absolute_url }}",
+  "email": "itsrougelab@gmail.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Cuneo", "addressRegion": "CN", "addressCountry": "IT"},
+  "areaServed": [{"@type": "City", "name": "Cuneo"}, {"@type": "Country", "name": "Italia"}],
+  "availableLanguage": "it",
+  "knowsAbout": ["Coaching ciclismo", "Coaching corsa", "Allenamento della forza", "Biomeccanica del ciclismo", "Bike fitting"],
+  "founder": {
+    "@type": "Person",
+    "name": "Lorenzo Rosso",
+    "jobTitle": "Chinesiologo",
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Università degli Studi di Torino"},
+    "sameAs": ["https://linkedin.com/in/lorenzo-rosso-94026223b/", "https://strava.com/athletes/80125777"]
+  },
+  "sameAs": ["https://instagram.com/itsrougelab", "https://rossolorenzo.substack.com"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servizi",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Coaching ciclismo"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Coaching corsa"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Personal training"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Consulenza a distanza"}}
+    ]
+  }
+}
+</script>{% endif %}
 </head><body>
 <a class="skip-link" href="#main-content">Vai al contenuto</a>
 <header class="navbar"><div class="nav-inner">
