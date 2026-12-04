@@ -19,6 +19,16 @@
 {% if page.url == '/' %}<script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Rouge Lab",
+  "alternateName": ["RougeLab", "Rouge Lab – Lorenzo Rosso"],
+  "url": "{{ '/' | absolute_url }}",
+  "inLanguage": "it"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "@id": "{{ '/' | absolute_url }}#rougelab",
   "name": "Rouge Lab",
