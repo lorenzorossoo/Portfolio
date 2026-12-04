@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rouge Lab · Treadmill Test</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="test.css"></head><body>
+<header><div class="brand"><img src="assets/logo.jpg" alt="Rouge Lab"><span id="brandName"></span></div>
+<div class="lang"><button data-l="it">IT</button><button data-l="en">EN</button></div></header>
+<main>
+<div id="vSetup">
+<div class="hero"><small data-i="heroS"></small><h1 data-i="heroT"></h1><p data-i="heroP"></p></div>
+<section class="card"><h2 data-i="athlete"></h2><div class="grid">
+<label><span data-i="name"></span><input id="name"></label><label><span data-i="date"></span><input id="date" type="date"></label>
+<label><span data-i="weight"></span><input id="weight" type="number" step="0.1"></label><label><span data-i="hrmax"></span><input id="hrmax" type="number"></label></div>
+<label style="margin-top:12px"><span data-i="notes"></span><textarea id="notes"></textarea></label></section>
+<section class="card"><h2 data-i="setup"></h2><p class="hint" data-i="hint"></p><div class="grid">
+<label><span data-i="warm"></span><input id="warm" type="number" value="5"></label><label><span data-i="warmV"></span><input id="warmV" type="number" step="0.1" value="8"></label>
+<label><span data-i="startV"></span><input id="startV" type="number" step="0.1" value="10"></label><label><span data-i="inc"></span><input id="inc" type="number" step="0.1" value="0.5"></label>
+<label><span data-i="maxV"></span><input id="maxV" type="number" step="0.1" value="15"></label><label><span data-i="stage"></span><input id="stage" type="number" step="5" value="60"></label>
+<label><span data-i="g0"></span><input id="g0" type="number" step="0.5" value="1"></label><label><span data-i="incG"></span><input id="incG" type="number" step="0.5" value="0.5"></label></div></section>
+<section class="card"><div class="grid"><button id="bConn" class="cta sm"></button><button id="bDemo" class="cta sm alt"></button></div>
+<p id="bleState" class="hint"></p><label class="manual"><span data-i="manual"></span><input id="manualHR" type="number"></label></section>
+<button id="bStart" class="cta"></button></div>
+<div id="vRun" hidden>
+<div class="live"><div class="phase" id="phase"></div>
+<div class="big"><div><small data-i="speed"></small><b id="lvSpeed">–</b><i>km/h</i></div><div><small data-i="grade"></small><b id="lvGrade">–</b><i>%</i></div><div><small data-i="hr"></small><b id="lvHR">–</b><i>bpm</i></div></div>
+<div class="sub"><span id="lvPace"></span><span id="lvTime"></span></div>
+<div class="bar"><div id="bar"></div></div><div class="sub"><span><span data-i="next"></span> <b id="lvNext"></b></span><span id="lvWarn" class="warn"></span></div></div>
+<canvas id="live" width="1000" height="300"></canvas>
+<label class="manrun manual"><span data-i="manual"></span><input id="manualHR2" type="number"></label>
+<button id="bStop" class="cta stop"></button></div>
+<div id="vRes" hidden><section class="card" id="out"></section></div>
+<footer><a id="siteLink" target="_blank" rel="noopener"></a></footer>
+</main>
+<script src="config.js"></script><script src="assets/logo-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="i18n.js"></script><script src="analysis.js"></script><script src="hr.js"></script><script src="pdf.js"></script><script src="app.js"></script>
+</body></html>
