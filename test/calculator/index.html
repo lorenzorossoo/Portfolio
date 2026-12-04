@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rouge Lab · Performance Calculator</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><img src="assets/logo.jpg" alt="Rouge Lab"><span id="brandName"></span></div>
+<div class="lang"><button data-l="it" title="Italiano"><svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce2b37"/></svg></button>
+<button data-l="en" title="English"><svg viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></button></div></header>
+<main>
+<nav class="tabs"><button id="tCyc" class="on" data-t="cyc"></button><button id="tRun" data-t="run"></button></nav>
+<section class="card"><h2 data-i="athlete"></h2><div class="grid">
+<label><span data-i="name"></span><input id="name"></label>
+<label><span data-i="date"></span><input id="date" type="date"></label>
+<label><span data-i="weight"></span><input id="weight" type="number" step="0.1"></label>
+<label><span data-i="hrmax"></span><input id="hrmax" type="number"></label>
+<label class="runonly"><span data-i="hrrest"></span><input id="hrrest" type="number"></label></div></section>
+
+<section id="cyc"><div class="card"><h2 data-i="cycTests"></h2>
+<p class="hint" data-i="cycHint"></p><div id="cycRows"></div>
+<label class="chk"><input type="checkbox" id="useHR"> <span data-i="useHR"></span></label>
+<div class="grid"><label><span data-i="peak5"></span><input id="peak5" type="number"></label>
+<label><span data-i="peak60"></span><input id="peak60" type="number"></label></div></div></section>
+
+<section id="run" hidden><div class="card"><div class="seg"><button id="m1" class="on" data-m="multi"></button><button id="m2" data-m="t30"></button></div>
+<div id="runMulti"><p class="hint" data-i="runHint"></p><div id="runRows"></div></div>
+<div id="run30" hidden><div class="grid"><label><span data-i="hr30"></span><input id="hr30" type="number"></label>
+<label><span data-i="dist30"></span><input id="dist30" type="number" step="0.01"></label></div></div></div></section>
+
+<button id="calc" class="cta"></button>
+<section id="out" class="card" hidden></section>
+<footer><a id="siteLink" target="_blank" rel="noopener"></a></footer>
+</main>
+<script src="config.js"></script><script src="assets/logo-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="i18n.js"></script><script src="calc.js"></script><script src="pdf.js"></script><script src="app.js"></script>
+</body></html>
