@@ -1,2 +1,2 @@
 # Rouge Lab Treadmill Test
-GitHub Pages (HTTPS necessario per Web Bluetooth). Chrome/Edge su Android o desktop; iPhone: Bluefy.
+GitHub Pages (HTTPS). Chrome/Edge su Android o desktop; iPhone: app Bluefy. Controllo tapis via FTMS (0x1826).

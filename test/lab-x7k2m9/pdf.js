@@ -14,7 +14,6 @@ function makePDF(r,lang,chart,protoText){
  const glass=(x,y,w,h,col,tcol,label,val,sub)=>{alpha(.16);d.setFillColor(...rgb(col));d.roundedRect(x,y,w,h,4,4,"F");alpha(1);d.setDrawColor(...rgb(col));d.setLineWidth(.6);d.roundedRect(x,y,w,h,4,4,"S");
   d.setTextColor(...rgb(tcol));d.setFont("helvetica","bold");d.setFontSize(7.5);d.text(label,x+5,y+7);d.setFont("times","bold");d.setFontSize(22);d.text(val,x+5,y+18);d.setFont("helvetica","normal");d.setFontSize(8.5);d.text(sub,x+5,y+24)};
  const mini=(x,y,w,l,v)=>{d.setFillColor(...rgb(dk));d.roundedRect(x,y,w,15,3,3,"F");d.setTextColor(...rgb(co));d.setFont("helvetica","normal");d.setFontSize(7.5);d.text(l,x+4,y+5.5);d.setTextColor(255);d.setFont("helvetica","bold");d.setFontSize(11);d.text(v,x+4,y+12)};
- // PAGINA 1: dettagli -> risultati -> grafico
  header(44,true);
  d.setTextColor(...rgb(dk));d.setFont("times","bold");d.setFontSize(18);d.text(r.ath.name,12,56);
  d.setFont("helvetica","normal");d.setFontSize(9);d.setTextColor(110);d.text(r.ath.date||"",12,61.5);
@@ -31,7 +30,6 @@ function makePDF(r,lang,chart,protoText){
  y+=32;mini(12,y,gw,T("vmax"),a.vMax.toFixed(1)+" km/h eq.");mini(12+gw+5,y,gw,T("hrobs"),Math.round(a.hrMaxObs)+" bpm");
  y+=25;sec(T("chart"),y);const ih=Math.min((W-24)*560/1400,285-(y+4)-6);
  d.addImage(chart(r,1400,560).toDataURL("image/png"),"PNG",12,y+3,ih*1400/560,ih);footer();
- // PAGINA 2
  d.addPage();header(24,false);y=36;sec(T("zones"),y);d.setFont("helvetica","normal");d.setFontSize(8);d.setTextColor(110);d.text(T("eqn").replace("%g",r.g0),W-12,y,{align:"right"});y+=5;
  b.zs.forEach((q,i)=>{const N=60,c0=rgb(zc[i]);for(let k=0;k<N;k++){const c=mix(c0,[255,255,255],.82*k/N);d.setFillColor(...c);d.rect(12+k*(W-24)/N,y,(W-24)/N+.2,10,"F")}
   d.setFillColor(...c0);d.roundedRect(12,y,3,10,1,1,"F");

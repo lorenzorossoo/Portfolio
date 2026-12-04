@@ -11,6 +11,7 @@ main{max-width:820px;margin:20px auto;padding:0 14px}
 .card{background:#ffffffd9;backdrop-filter:blur(6px);border:1px solid #6b122616;border-radius:18px;padding:18px;margin-bottom:14px;box-shadow:0 6px 24px #6b122612}
 h2{margin-top:0;color:var(--wine)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 label{display:flex;flex-direction:column;font-size:.85rem;gap:4px}input,textarea{padding:9px;border:1px solid #cdbfb6;border-radius:10px;font-size:1rem;font-family:inherit}
+label.chk{flex-direction:row;align-items:center;gap:8px;margin:10px 0}label.chk input{width:20px;height:20px}
 .hint{font-size:.85rem;color:#6d5a5a}
 .cta{width:100%;padding:15px;border:0;border-radius:14px;background:linear-gradient(115deg,var(--wine),var(--coral));color:#fff;font-size:1.1rem;font-weight:700;cursor:pointer;margin-bottom:14px}
 .zone{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:10px;color:var(--dark);margin:5px 0;font-weight:600;font-size:.92rem}
@@ -24,3 +25,4 @@ label{display:flex;flex-direction:column;font-size:.85rem;gap:4px}input,textarea
 canvas{width:100%;border-radius:10px}.warn{color:#b8264a;font-size:.85rem}
 footer{text-align:center;padding:20px}footer a{color:var(--wine);font-weight:600}
 body.connected .manual{display:none}
+details.card summary{cursor:pointer;font-weight:600;color:var(--wine)}pre#tmLog{font-size:.75rem;white-space:pre-wrap;max-height:200px;overflow:auto}
