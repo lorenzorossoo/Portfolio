@@ -1,10 +1,8 @@
 ---
 layout: default
 title: Home
+seo_title: "Rouge Lab – Chinesiologo a Cuneo | Coaching ciclismo, corsa e forza"
 ---
-
-<!-- Rifiniture limitate alla homepage; gli altri stili restano invariati. -->
-<link rel="stylesheet" href="{{ '/mobile-refinements.css' | relative_url }}">
 
 <section id="home" class="hero">
   <div class="container hero-inner">
@@ -79,7 +77,11 @@ title: Home
           funzionare davvero.
         </p>
 
-        
+        <p class="about-more">
+          Prima degli studi c’è stato lo sport: atletica, nuoto, mountain bike,
+          kickboxing e calcio, fino alla bici da strada.
+          <a href="https://rossolorenzo.substack.com/p/una-vita-in-movimento-come-sono-arrivato" target="_blank" rel="noopener">Leggi la mia storia sportiva su Substack <span aria-hidden="true">↗</span></a>
+        </p>
       </div>
     </div>
   </div>
@@ -168,6 +170,11 @@ title: Home
         allenamento su misura.
       </p>
 
+      <p>
+        Preferisci l’email? Scrivimi a
+        <a href="mailto:itsrougelab@gmail.com" class="contact-email">itsrougelab@gmail.com</a>
+      </p>
+
       <div class="social-icons">
         <a href="https://instagram.com/itsrougelab" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -202,6 +209,12 @@ title: Home
       data-success="{{ '/grazie/' | relative_url }}"
       data-formspree="https://formspree.io/f/mqpaarrk"
     >
+      <input type="hidden" name="_subject" value="Nuovo messaggio dal sito Rouge Lab">
+      <div class="form-hp" aria-hidden="true">
+        <label for="sito-web">Lascia vuoto questo campo</label>
+        <input type="text" id="sito-web" name="_gotcha" tabindex="-1" autocomplete="off">
+      </div>
+
       <label for="nome">Nome</label>
       <input autocomplete="name" type="text" id="nome" name="nome" required>
 
