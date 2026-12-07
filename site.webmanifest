@@ -1,0 +1,19 @@
+---
+layout: null
+permalink: /site.webmanifest
+sitemap: false
+---
+{
+  "name": "Rouge Lab",
+  "short_name": "Rouge Lab",
+  "description": "Coaching ciclismo, corsa e forza evidence-based",
+  "start_url": "{{ '/' | relative_url }}",
+  "scope": "{{ '/' | relative_url }}",
+  "display": "browser",
+  "background_color": "#141214",
+  "theme_color": "#141214",
+  "icons": [
+    {"src": "{{ '/assets/homePage/favicon-192.png' | relative_url }}", "sizes": "192x192", "type": "image/png"},
+    {"src": "{{ '/assets/homePage/favicon-512.png' | relative_url }}", "sizes": "512x512", "type": "image/png"}
+  ]
+}
