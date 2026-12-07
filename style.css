@@ -127,11 +127,15 @@ p {
 }
 
 .section-intro {
-  max-width: 650px;
-  margin: 0 auto 52px;
+  max-width: 560px;
+  margin: 0 0 52px;
   color: var(--gray);
-  text-align: center;
   font-size: 1.05rem
+}
+
+h2.center+.section-intro {
+  margin-inline: auto;
+  text-align: center
 }
 
 .skip-link {
@@ -260,7 +264,6 @@ p {
   min-width: 0
 }
 
-.tagline,
 .eyebrow {
   font-size: .67rem;
   text-transform: uppercase;
@@ -270,7 +273,14 @@ p {
 }
 
 .tagline {
-  color: #f2c9bd
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f2c9bd;
+  margin-bottom: 26px
+}
+
+.nb {
+  white-space: nowrap
 }
 
 .eyebrow {
@@ -390,16 +400,6 @@ p {
   display: none
 }
 
-.about-title:before {
-  content: '01 /';
-  display: block;
-  font-family: var(--font-body);
-  font-size: .7rem;
-  letter-spacing: .1em;
-  color: var(--red);
-  margin-bottom: 18px
-}
-
 .about-inner {
   display: grid;
   grid-template-columns: .9fr 1.1fr;
@@ -439,57 +439,6 @@ p {
 .about-more a {
   display: block;
   margin-top: 8px
-}
-
-.services-scroller {
-  counter-reset: service;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px
-}
-
-.service-card {
-  counter-increment: service;
-  position: relative;
-  padding: 32px 28px 38px;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  min-width: 0;
-  transition: transform .25s, border-color .25s
-}
-
-.service-card:before {
-  content: '0' counter(service);
-  display: block;
-  margin-bottom: 42px;
-  font-size: .75rem;
-  color: var(--gray)
-}
-
-.service-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--red)
-}
-
-.service-card .tag {
-  display: block;
-  color: var(--red);
-  font-size: .63rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .12em;
-  margin-bottom: 12px
-}
-
-.service-card p {
-  font-size: .88rem;
-  color: var(--gray);
-  margin: 0
-}
-
-.scroller-hint {
-  display: none
 }
 
 .blog-list {
@@ -1058,11 +1007,6 @@ details p {
     line-height: 1.1
   }
 
-  .tagline {
-    font-size: .6rem;
-    letter-spacing: .1em
-  }
-
   .hero-image-desktop {
     display: none
   }
@@ -1105,19 +1049,6 @@ details p {
     height: 450px;
     max-height: 120vw;
     border-radius: 5px 5px 90px 5px
-  }
-
-  .services-scroller {
-    grid-template-columns: 1fr;
-    gap: 14px
-  }
-
-  .service-card {
-    padding: 26px
-  }
-
-  .service-card:before {
-    margin-bottom: 22px
   }
 
   .section-intro {
@@ -1175,23 +1106,7 @@ details p {
   }
 }
 
-/* Comparsa morbida delle sezioni allo scroll (solo con JS attivo) */
-.js .reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity .6s ease, transform .6s ease
-}
-
-.js .reveal.in {
-  opacity: 1;
-  transform: none
-}
-
 @media(prefers-reduced-motion:reduce) {
-  .js .reveal {
-    opacity: 1;
-    transform: none
-  }
 
   html {
     scroll-behavior: auto
@@ -1204,44 +1119,13 @@ details p {
     animation: none !important
   }
 
-  .btn-primary:hover,
-  .service-card:hover {
+  .btn-primary:hover {
     transform: none
   }
 }
 
-/* Rifiniture homepage (ex mobile-refinements.css): servizi a scorrimento su mobile. */
-.about-title::before { content: none; display: none; }
-.services-scroller:focus-visible { outline: 3px solid #bc604c; outline-offset: 5px; }
+/* Rifiniture homepage. */
 @media (max-width: 760px) {
-  #servizi .services-scroller {
-    display: flex;
-    gap: 16px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-padding-inline: 2px;
-    padding: 5px 2px 20px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: thin;
-    scrollbar-color: var(--red) var(--border);
-    overscroll-behavior-x: contain;
-  }
-  #servizi .service-card,
-  #servizi .service-card:nth-child(n+4) {
-    flex: 0 0 88%;
-    grid-column: auto;
-    scroll-snap-align: start;
-    min-width: 0;
-    padding: 26px;
-    transform: none;
-  }
-  #servizi .scroller-hint {
-    display: block;
-    margin: 8px 0 0;
-    text-align: center;
-    color: var(--gray);
-    font-size: .75rem;
-  }
   #contatti #contact-data-note {
     margin-top: -6px;
     margin-bottom: 16px;
@@ -1271,4 +1155,110 @@ details p {
   width: 1px;
   height: 1px;
   overflow: hidden;
+}
+
+/* Servizi: elenco a righe, titolo fisso a sinistra */
+.services-layout {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 80px;
+  align-items: start
+}
+
+.services-intro {
+  position: sticky;
+  top: 120px
+}
+
+.services-intro .section-intro {
+  margin-bottom: 0
+}
+
+.service-list {
+  border-top: 1px solid var(--border)
+}
+
+.service-row {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 24px;
+  padding: 34px 0 36px;
+  border-bottom: 1px solid var(--border)
+}
+
+.service-row .tag {
+  padding-top: .55rem;
+  color: var(--red);
+  font-size: .85rem;
+  font-weight: 600
+}
+
+.service-row h3 {
+  margin-bottom: 10px
+}
+
+.service-row p {
+  margin: 0;
+  max-width: 520px;
+  font-size: .93rem;
+  color: var(--gray)
+}
+
+@media (max-width: 900px) {
+  .services-layout {
+    grid-template-columns: 1fr;
+    gap: 36px
+  }
+
+  .services-intro {
+    position: static
+  }
+}
+
+@media (max-width: 560px) {
+  .service-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 26px 0 28px
+  }
+
+  .service-row .tag {
+    padding-top: 0
+  }
+}
+
+/* Un solo momento di movimento: l'ingresso dell'hero */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-text>* {
+    animation: rise .8s cubic-bezier(.2, .7, .2, 1) both
+  }
+
+  .hero-text>*:nth-child(2) {
+    animation-delay: .08s
+  }
+
+  .hero-text>*:nth-child(n+3) {
+    animation-delay: .16s
+  }
+
+  .hero-image img {
+    animation: arch 1.1s cubic-bezier(.2, .7, .2, 1) .1s both
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px)
+  }
+}
+
+@keyframes arch {
+  from {
+    clip-path: inset(100% 0 0 0)
+  }
+
+  to {
+    clip-path: inset(0)
+  }
 }
