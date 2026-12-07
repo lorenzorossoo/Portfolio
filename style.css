@@ -226,7 +226,8 @@ p {
   position: relative;
   isolation: isolate;
   color: var(--white);
-  background: var(--night) url('assets/design/rouge-atmosphere.jpg') center/cover no-repeat
+  background: var(--night) url('assets/design/rouge-atmosphere.jpg') center/cover no-repeat;
+  background-image: image-set(url('assets/design/rouge-atmosphere.webp') type('image/webp'), url('assets/design/rouge-atmosphere.jpg') type('image/jpeg'))
 }
 
 .hero:before,
@@ -236,6 +237,7 @@ p {
   inset: 0;
   z-index: -1;
   background: url('assets/design/grain.png');
+  background-image: image-set(url('assets/design/grain.webp') type('image/webp'), url('assets/design/grain.png') type('image/png'));
   opacity: .22;
   pointer-events: none
 }
@@ -1173,7 +1175,24 @@ details p {
   }
 }
 
+/* Comparsa morbida delle sezioni allo scroll (solo con JS attivo) */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .6s ease, transform .6s ease
+}
+
+.js .reveal.in {
+  opacity: 1;
+  transform: none
+}
+
 @media(prefers-reduced-motion:reduce) {
+  .js .reveal {
+    opacity: 1;
+    transform: none
+  }
+
   html {
     scroll-behavior: auto
   }
