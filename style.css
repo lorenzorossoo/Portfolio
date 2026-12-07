@@ -1412,3 +1412,17 @@ details p{max-width:62ch;font-size:1rem}
  .service-row{grid-template-columns:1fr;gap:10px}
  .service-row .tag{margin-top:0}
 }
+
+/* Privacy e pagine di testo lungo */
+.article-section,.article-container{}
+.article-container{max-width:780px}
+.article-header h1,.article-container>h1{font-size:clamp(2.6rem,5vw,4rem);margin-bottom:14px}
+.article-meta{letter-spacing:0;font-size:.85rem;color:var(--gray);margin:0 0 48px;padding-bottom:32px;border-bottom:1px solid var(--border)}
+.article-container>.back-link:first-child{margin-bottom:40px}
+.article-body{font-size:1.02rem;line-height:1.85}
+.article-body>p,.article-body li{max-width:68ch}
+.article-body h2{font-size:1.65rem;letter-spacing:-.035em;margin:56px 0 16px;padding-top:32px;border-top:1px solid var(--border)}
+.article-body h2:first-of-type{border-top:0;padding-top:0}
+.article-body li::marker{color:var(--red)}
+.article-body a{color:var(--red);text-underline-offset:4px}
+.article-body strong{font-weight:600}
