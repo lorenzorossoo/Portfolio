@@ -5,6 +5,5 @@ sitemap: false
 ---
 User-agent: *
 Allow: /
-Disallow: /test/
 
 Sitemap: {{ '/sitemap.xml' | absolute_url }}
