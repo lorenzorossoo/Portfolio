@@ -1,4 +1,4 @@
 /* Font variabili locali in WOFF2, ridotti ai caratteri latini (italiano incluso). */
-@font-face{font-family:'Inter';src:url('assets/fonts/Inter-Variable.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
-@font-face{font-family:'Fraunces';src:url('assets/fonts/Fraunces-Variable.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
-@font-face{font-family:'Fraunces';src:url('assets/fonts/Fraunces-Italic-Variable.woff2') format('woff2');font-style:italic;font-weight:100 900;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/Inter-Variable.woff2') format('woff2');font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:'Fraunces';src:url('assets/fonts/Fraunces-Variable.woff2') format('woff2');font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:'Fraunces';src:url('assets/fonts/Fraunces-Italic-Variable.woff2') format('woff2');font-style:italic;font-weight:400 700;font-display:swap}
