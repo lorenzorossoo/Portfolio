@@ -18,15 +18,15 @@
     "semantic_hash": ""
   },
   "style.css": {
-    "mtime": 1796814460.0158656,
-    "seen": 1796814478.525731,
-    "ast_hash": "16920a02d78026b3c7d59bb8d773982f",
+    "mtime": 1796815196.117378,
+    "seen": 1796815200.684031,
+    "ast_hash": "a44249f5f0ac6edcdf9dad875866fa37",
     "semantic_hash": ""
   },
   "404.html": {
-    "mtime": 1795893210.021203,
-    "seen": 1796801758.201154,
-    "ast_hash": "bffbba946b88e48fafd7b8a75b7316e4",
+    "mtime": 1796815054.7238128,
+    "seen": 1796815112.503365,
+    "ast_hash": "51ca833078b3b93ffe0ba43a8e15aec3",
     "semantic_hash": ""
   },
   "_layouts/default.html": {
@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "blog.html": {
-    "mtime": 1796397124.0650735,
-    "seen": 1796801758.201157,
-    "ast_hash": "4b0fb949348d3baebeec9829d80bad6e",
+    "mtime": 1796815054.724338,
+    "seen": 1796815112.50337,
+    "ast_hash": "89cdd84abc6788e9decbe8dd76615a67",
     "semantic_hash": ""
   },
   "errore.html": {
@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1796814463.950547,
-    "seen": 1796814478.5257401,
-    "ast_hash": "526e5c69f8cc1273954b77069ed1c3fc",
+    "mtime": 1796815196.116504,
+    "seen": 1796815200.6840398,
+    "ast_hash": "b3aacee527a8af1c2408c8271db28f1d",
     "semantic_hash": ""
   },
   "privacy.html": {
