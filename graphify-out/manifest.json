@@ -1,8 +1,8 @@
 {
   "_config.yml": {
-    "mtime": 1796814109.0617669,
-    "seen": 1796814109.999397,
-    "ast_hash": "43bf6547ec9c1f1fdbcf38bc60f9c5f0",
+    "mtime": 1796822922.1269186,
+    "seen": 1796822999.908093,
+    "ast_hash": "022147ba2a30940fa04bd2a473426600",
     "semantic_hash": ""
   },
   "fonts.css": {
@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "style.css": {
-    "mtime": 1796815196.117378,
-    "seen": 1796815200.684031,
-    "ast_hash": "a44249f5f0ac6edcdf9dad875866fa37",
+    "mtime": 1796822860.4860675,
+    "seen": 1796822999.9081001,
+    "ast_hash": "3d49a499b81038c32dc0298d6d193910",
     "semantic_hash": ""
   },
   "404.html": {
@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "_layouts/default.html": {
-    "mtime": 1796814463.9498737,
-    "seen": 1796814478.525735,
-    "ast_hash": "43525658cdeda2694bca26747e6a986f",
+    "mtime": 1796822936.0354407,
+    "seen": 1796822999.908103,
+    "ast_hash": "08baaef3e78d8d62b61f113c5f7e211f",
     "semantic_hash": ""
   },
   "assets/fonts/OFL-Fraunces.txt": {
@@ -47,18 +47,6 @@
     "ast_hash": "09ed978d55339d326caa5e1495a6feb2",
     "semantic_hash": ""
   },
-  "blog.html": {
-    "mtime": 1796815054.724338,
-    "seen": 1796815112.50337,
-    "ast_hash": "89cdd84abc6788e9decbe8dd76615a67",
-    "semantic_hash": ""
-  },
-  "errore.html": {
-    "mtime": 1796397124.065521,
-    "seen": 1796801758.2011578,
-    "ast_hash": "e0433db3eee6e39114bce1fda53bf362",
-    "semantic_hash": ""
-  },
   "grazie.html": {
     "mtime": 1796397124.0662744,
     "seen": 1796801758.2011578,
@@ -66,15 +54,15 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1796815220.5621421,
-    "seen": 1796815231.201951,
-    "ast_hash": "59345cbbd3d694bfd624d10e782e9a29",
+    "mtime": 1796822948.2756088,
+    "seen": 1796822999.908106,
+    "ast_hash": "b1dec21be14c00f2de0799f3a4d2250b",
     "semantic_hash": ""
   },
   "privacy.html": {
-    "mtime": 1796814109.0893617,
-    "seen": 1796814109.999412,
-    "ast_hash": "38992ad0dd972627ca33a0b08790aab1",
+    "mtime": 1796822948.2762299,
+    "seen": 1796822999.908107,
+    "ast_hash": "1f20f462cd52e5fe0e6291e502bb9d28",
     "semantic_hash": ""
   },
   "assets/design/grain.png": {
@@ -114,15 +102,9 @@
     "semantic_hash": ""
   },
   "assets/homePage/imgLaurea.jpg": {
-    "mtime": 1793978340.0,
-    "seen": 1796801758.2011678,
-    "ast_hash": "5648f14be5a6aaba9c6310c829f451e1",
-    "semantic_hash": ""
-  },
-  "assets/homePage/imgSport.JPG": {
-    "mtime": 1793978340.0,
-    "seen": 1796801758.201169,
-    "ast_hash": "7916cc220ab90b47d165a9fce40f5c82",
+    "mtime": 1796822906.0378292,
+    "seen": 1796822999.908119,
+    "ast_hash": "e4640b3098075fa0eb67b1149d8eb473",
     "semantic_hash": ""
   },
   "assets/homePage/logo.jpg": {
@@ -195,6 +177,18 @@
     "mtime": 1796814109.0817337,
     "seen": 1796814109.999428,
     "ast_hash": "32a5da30b4df324a7ebe854bf588af2c",
+    "semantic_hash": ""
+  },
+  "_data/faq.yml": {
+    "mtime": 1796822915.2779984,
+    "seen": 1796822999.908096,
+    "ast_hash": "7fb9bdb04d1b7cc8f760f931d8da9278",
+    "semantic_hash": ""
+  },
+  "assets/homePage/imgSport.jpg": {
+    "mtime": 1796822906.034751,
+    "seen": 1796822999.9081202,
+    "ast_hash": "c4670a8e7e5fecb6a54e69fed6fad8b6",
     "semantic_hash": ""
   }
 }

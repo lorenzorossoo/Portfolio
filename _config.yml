@@ -10,6 +10,9 @@ exclude:
   - NOTE-PRIVACY.md
   - ISTRUZIONI.txt
   - VERIFICHE.md
+  - CLAUDE.md
+  - graphify-out
+  - test
 
 plugins:
   - jekyll-sitemap

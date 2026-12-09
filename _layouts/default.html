@@ -42,7 +42,7 @@
   "description": "{{ site.description }}",
   "url": "{{ '/' | absolute_url }}",
   "logo": "{{ '/assets/homePage/logo.jpg' | absolute_url }}",
-  "image": ["{{ '/assets/homePage/imgSport.JPG' | absolute_url }}", "{{ '/assets/homePage/logo.jpg' | absolute_url }}"],
+  "image": ["{{ '/assets/homePage/imgSport.jpg' | absolute_url }}", "{{ '/assets/homePage/logo.jpg' | absolute_url }}"],
   "priceRange": "€€",
   "email": "itsrougelab@gmail.com",
   "address": {"@type": "PostalAddress", "addressLocality": "Cuneo", "addressRegion": "CN", "addressCountry": "IT"},
@@ -73,12 +73,8 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Posso essere seguito anche online?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Coaching ciclismo, coaching corsa e personal training sono disponibili sia online sia in presenza a Cuneo."}},
-    {"@type": "Question", "name": "Il primo contatto è gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Il primo contatto avviene via email e i successivi confronti per scegliere il piano sono gratuiti, senza obbligo di acquisto."}},
-    {"@type": "Question", "name": "Quali strumenti mi servono per ciclismo e corsa?", "acceptedAnswer": {"@type": "Answer", "text": "Per i percorsi endurance lo strumento minimo richiesto è una fascia cardio. Nel ciclismo il misuratore di potenza è consigliato, ma non obbligatorio."}},
-    {"@type": "Question", "name": "Come ci confrontiamo durante il percorso?", "acceptedAnswer": {"@type": "Answer", "text": "Il contatto è continuativo: confrontarci su allenamenti, sensazioni e impegni aiuta ad adattare il lavoro. Canali e modalità si concordano all'avvio."}},
-    {"@type": "Question", "name": "Cosa scrivo nel primo messaggio?", "acceptedAnswer": {"@type": "Answer", "text": "La disciplina che pratichi, il tuo obiettivo, il tempo disponibile e se preferisci online o in presenza, senza inserire dati sanitari."}}
+  "mainEntity": [{% for item in site.data.faq %}
+    {"@type": "Question", "name": {{ item.domanda | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.risposta | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}
   ]
 }
 </script>{% endif %}
@@ -89,6 +85,7 @@
 <nav aria-label="Navigazione principale"><ul class="nav-links" id="primary-menu">
 <li class="mobile-only"><a href="{{ '/' | relative_url }}">Home</a></li>
 <li><a href="{{ '/#chi-sono' | relative_url }}">Chi sono</a></li><li><a href="{{ '/#servizi' | relative_url }}">Servizi</a></li>
+<li><a href="{{ '/#come-lavoro' | relative_url }}">Come lavoriamo</a></li><li><a href="{{ '/#faq' | relative_url }}">FAQ</a></li>
 <li><a href="https://rossolorenzo.substack.com" target="_blank" rel="noopener">Substack <span aria-hidden="true">↗</span></a></li><li><a href="{{ '/#contatti' | relative_url }}" class="btn-nav">Contattami</a></li>
 </ul></nav>
 <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="primary-menu"><span></span><span></span><span></span></button>
