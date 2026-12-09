@@ -4,23 +4,30 @@
 {% capture page_title %}{% if page.seo_title %}{{ page.seo_title }}{% elsif page.title %}{{ page.title }} | Rouge Lab{% else %}Rouge Lab{% endif %}{% endcapture %}{% assign page_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | escape %}
 <title>{{ page_title | escape }}</title>
 <meta name="description" content="{{ page_description }}">
-{% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+{% if page.noindex %}<meta name="robots" content="noindex,follow">{% else %}<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">{% endif %}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="preload" href="{{ '/assets/fonts/Inter-Variable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/Fraunces-Variable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/style.css' | relative_url }}"><link rel="stylesheet" href="{{ '/fonts.css' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/homePage/favicon-32.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="48x48" href="{{ '/assets/homePage/favicon-48.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="96x96" href="{{ '/assets/homePage/favicon-96.png' | relative_url }}">
 <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/homePage/favicon-192.png' | relative_url }}">
 <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/homePage/apple-touch-icon.png' | relative_url }}">
+<link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
 <meta property="og:site_name" content="Rouge Lab"><meta property="og:title" content="{{ page_title | escape }}"><meta property="og:locale" content="it_IT">
 <meta property="og:description" content="{{ page_description }}">
-<meta property="og:image" content="{{ '/assets/homePage/logo.jpg' | absolute_url }}"><meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/homePage/og-image.jpg' | absolute_url }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Logo Rouge Lab"><meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ '/assets/homePage/logo.jpg' | absolute_url }}"><meta name="author" content="Lorenzo Rosso">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ page_title | escape }}"><meta name="twitter:description" content="{{ page_description }}"><meta name="twitter:image" content="{{ '/assets/homePage/og-image.jpg' | absolute_url }}"><meta name="author" content="Lorenzo Rosso">
 {% if page.url == '/' %}<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": "{{ '/' | absolute_url }}#website",
   "name": "Rouge Lab",
+  "publisher": {"@id": "{{ '/' | absolute_url }}#rougelab"},
   "alternateName": ["RougeLab", "Rouge Lab – Lorenzo Rosso"],
   "url": "{{ '/' | absolute_url }}",
   "inLanguage": "it"
@@ -29,13 +36,14 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": ["ProfessionalService", "HealthAndBeautyBusiness"],
   "@id": "{{ '/' | absolute_url }}#rougelab",
   "name": "Rouge Lab",
   "description": "{{ site.description }}",
   "url": "{{ '/' | absolute_url }}",
   "logo": "{{ '/assets/homePage/logo.jpg' | absolute_url }}",
-  "image": "{{ '/assets/homePage/imgSport.JPG' | absolute_url }}",
+  "image": ["{{ '/assets/homePage/imgSport.JPG' | absolute_url }}", "{{ '/assets/homePage/logo.jpg' | absolute_url }}"],
+  "priceRange": "€€",
   "email": "itsrougelab@gmail.com",
   "address": {"@type": "PostalAddress", "addressLocality": "Cuneo", "addressRegion": "CN", "addressCountry": "IT"},
   "areaServed": [{"@type": "City", "name": "Cuneo"}, {"@type": "Country", "name": "Italia"}],
@@ -59,6 +67,19 @@
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Consulenza a distanza"}}
     ]
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Posso essere seguito anche online?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Coaching ciclismo, coaching corsa e personal training sono disponibili sia online sia in presenza a Cuneo."}},
+    {"@type": "Question", "name": "Il primo contatto è gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Il primo contatto avviene via email e i successivi confronti per scegliere il piano sono gratuiti, senza obbligo di acquisto."}},
+    {"@type": "Question", "name": "Quali strumenti mi servono per ciclismo e corsa?", "acceptedAnswer": {"@type": "Answer", "text": "Per i percorsi endurance lo strumento minimo richiesto è una fascia cardio. Nel ciclismo il misuratore di potenza è consigliato, ma non obbligatorio."}},
+    {"@type": "Question", "name": "Come ci confrontiamo durante il percorso?", "acceptedAnswer": {"@type": "Answer", "text": "Il contatto è continuativo: confrontarci su allenamenti, sensazioni e impegni aiuta ad adattare il lavoro. Canali e modalità si concordano all'avvio."}},
+    {"@type": "Question", "name": "Cosa scrivo nel primo messaggio?", "acceptedAnswer": {"@type": "Answer", "text": "La disciplina che pratichi, il tuo obiettivo, il tempo disponibile e se preferisci online o in presenza, senza inserire dati sanitari."}}
+  ]
 }
 </script>{% endif %}
 </head><body>

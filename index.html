@@ -2,23 +2,24 @@
 layout: default
 title: Home
 seo_title: "Rouge Lab – Chinesiologo a Cuneo | Coaching ciclismo, corsa e forza"
+description: "Lorenzo Rosso, chinesiologo a Cuneo e online. Coaching ciclismo e corsa, personal training e programmi di forza su misura, basati su dati e ricerca scientifica."
 ---
 
 <section id="home" class="hero">
   <div class="container hero-inner">
     <div class="hero-text">
-      <p class="tagline">Chinesiologo &bull; Coaching endurance &amp; forza</p>
+      <p class="tagline">Chinesiologo, coaching endurance e forza</p>
 
       <h1>
-        Allenamento <span class="accent">evidence-based</span> per ciclisti,
+        Allenamento <span class="nb">evidence-based</span> per ciclisti,
         runner e atleti che vogliono capire, non solo allenarsi
       </h1>
 
       <div class="hero-image hero-image-mobile" aria-hidden="true">
-        <img
+        <picture><source type="image/webp" srcset="{{ '/assets/homePage/imgSport.webp' | relative_url }}"><img
           src="{{ '/assets/homePage/imgSport.JPG' | relative_url }}"
-          alt="Lorenzo Rosso in bicicletta" width="1080" height="1559"
-        >
+          alt="Lorenzo Rosso in bicicletta" width="1080" height="1559" decoding="async" fetchpriority="high"
+        ></picture>
       </div>
 
       <p class="subtitle">
@@ -34,11 +35,18 @@ seo_title: "Rouge Lab – Chinesiologo a Cuneo | Coaching ciclismo, corsa e forz
     </div>
 
     <div class="hero-image hero-image-desktop">
-      <img
+      <picture><source type="image/webp" srcset="{{ '/assets/homePage/imgSport.webp' | relative_url }}"><img
         src="{{ '/assets/homePage/imgSport.JPG' | relative_url }}"
-        alt="Lorenzo Rosso in bicicletta" width="1080" height="1559"
-      >
+        alt="Lorenzo Rosso in bicicletta" width="1080" height="1559" decoding="async" fetchpriority="high"
+      ></picture>
     </div>
+  </div>
+  <div class="container">
+    <dl class="hero-facts">
+      <div><dt>Dove</dt><dd>Cuneo e online</dd></div>
+      <div><dt>Discipline</dt><dd>Ciclismo, corsa, forza</dd></div>
+      <div><dt>Formazione</dt><dd>Scienze Motorie, Università di Torino</dd></div>
+    </dl>
   </div>
 </section>
 
@@ -48,11 +56,11 @@ seo_title: "Rouge Lab – Chinesiologo a Cuneo | Coaching ciclismo, corsa e forz
 
     <div class="about-inner">
   <div class="about-image">
-    <img
+    <picture><source type="image/webp" srcset="{{ '/assets/homePage/imgLaurea.webp' | relative_url }}"><img
       src="{{ '/assets/homePage/imgLaurea.jpg' | relative_url }}"
       alt="Lorenzo Rosso, chinesiologo"
       class="about-profile-image" loading="lazy" width="1080" height="1626"
-    >
+    ></picture>
   </div>
 
       <div class="about-text">
@@ -66,9 +74,9 @@ seo_title: "Rouge Lab – Chinesiologo a Cuneo | Coaching ciclismo, corsa e forz
         <p>
           Il mio lavoro non si ferma alla bici: seguo anche runner e atleti di
           endurance, oltre a persone in palestra che vogliono costruire un
-          percorso di forza solido. Il filo conduttore è sempre lo stesso
-          &mdash; unire l’esperienza pratica sul campo con l’analisi rigorosa
-          dei dati e della letteratura scientifica.
+          percorso di forza solido. Il filo conduttore è sempre lo stesso:
+          unire l’esperienza pratica sul campo con l’analisi dei dati e della
+          letteratura scientifica.
         </p>
 
         <p>
@@ -88,69 +96,62 @@ seo_title: "Rouge Lab – Chinesiologo a Cuneo | Coaching ciclismo, corsa e forz
 </section>
 
 <section id="servizi" class="section alt">
-  <div class="container">
-    <h2 class="center" id="services-title">Servizi</h2>
-
-    <p class="section-intro">
-      Percorsi personalizzati per ciclisti, runner e persone che si allenano in
-      palestra, basati su valutazione, dati e ricerca scientifica.
-    </p>
-
-    <div class="services-scroller" tabindex="0" role="region" aria-labelledby="services-title" aria-describedby="services-hint">
-      <div class="service-card">
-        <span class="tag">Ciclismo</span>
-        <h3>Coaching ciclismo</h3>
-        <p>
-          Programmazione dell’allenamento su strada, pianificazione della
-          stagione, gestione del carico e preparazione a gran fondo o eventi
-          endurance.
-        </p>
-      </div>
-
-      <div class="service-card">
-        <span class="tag">Corsa</span>
-        <h3>Coaching corsa</h3>
-        <p>
-          Piani di allenamento per 10K, mezza e maratona, gestione del carico e
-          della progressione per runner amatori e agonisti.
-        </p>
-      </div>
-
-<div class="service-card">
-        <span class="tag">Palestra</span>
-        <h3>Personal training</h3>
-        <p>
-          Programmi di forza e ipertrofia su misura, con tecnica supervisionata
-          e progressione basata sugli obiettivi individuali.
-        </p>
-      </div>
-
-      <div class="service-card">
-        <span class="tag">Online</span>
-        <h3>Consulenza a distanza</h3>
-        <p>
-          Piani di allenamento online con monitoraggio dati
-          (Intervals.icu, Strava), revisione periodica e aggiustamenti sui
-          progressi.
-        </p>
-      </div>
+  <div class="container services-layout">
+    <div class="services-intro">
+      <h2 id="services-title">Servizi</h2>
+      <p class="section-intro">
+        Percorsi personalizzati per ciclisti, runner e persone che si allenano
+        in palestra, basati su valutazione, dati e ricerca scientifica.
+      </p>
+      <p class="services-where">In presenza a Cuneo oppure online, ovunque tu sia.</p>
+      <a href="#contatti" class="btn-secondary-dark">Scrivimi per iniziare</a>
     </div>
 
-    <p class="scroller-hint" id="services-hint">
-      Scorri lateralmente per vedere tutti i servizi &rarr;
-    </p>
+    <div class="service-list" role="list" aria-labelledby="services-title">
+      <article class="service-row" role="listitem">
+        <span class="tag">Ciclismo</span>
+        <div>
+          <h3>Coaching ciclismo</h3>
+          <p>Programmazione dell’allenamento su strada, pianificazione della stagione, gestione del carico e preparazione a gran fondo o eventi endurance.</p>
+        </div>
+      </article>
+
+      <article class="service-row" role="listitem">
+        <span class="tag">Corsa</span>
+        <div>
+          <h3>Coaching corsa</h3>
+          <p>Piani di allenamento per 10K, mezza e maratona, gestione del carico e della progressione per runner amatori e agonisti.</p>
+        </div>
+      </article>
+
+      <article class="service-row" role="listitem">
+        <span class="tag">Palestra</span>
+        <div>
+          <h3>Personal training</h3>
+          <p>Programmi di forza e ipertrofia su misura, con tecnica supervisionata e progressione basata sugli obiettivi individuali.</p>
+        </div>
+      </article>
+
+      <article class="service-row" role="listitem">
+        <span class="tag">Online</span>
+        <div>
+          <h3>Consulenza a distanza</h3>
+          <p>Piani di allenamento online con monitoraggio dati (Intervals.icu, Strava), revisione periodica e aggiustamenti sui progressi.</p>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
 <section id="come-lavoro" class="section">
- <div class="container"><p class="eyebrow">Il percorso / Insieme</p><h2>Come lavoriamo</h2>
+ <div class="container"><h2>Come lavoriamo</h2>
  <p class="section-intro">Coaching ciclismo, corsa e personal training: in presenza a Cuneo e online.</p>
  <div class="work-grid">
- <div><span class="step-number">01</span><h3>Partiamo da un confronto</h3><p>Scrivimi via email o dal modulo. I confronti iniziali per scegliere il piano sono gratuiti: parliamo di obiettivi, disponibilità e del percorso più adatto.</p></div>
- <div><span class="step-number">02</span><h3>Un piano per la tua realtà</h3><p>Costruiamo il lavoro attorno alla disciplina, agli obiettivi e al tempo che puoi dedicare all’allenamento, online oppure in presenza a Cuneo.</p></div>
- <div><span class="step-number">03</span><h3>Restiamo in contatto</h3><p>Il confronto continua durante il percorso. Dati, sensazioni e difficoltà ci aiutano a capire cosa funziona e cosa va adattato.</p></div>
+ <div><span class="step-number">1</span><h3>Partiamo da un confronto</h3><p>Scrivimi via email o dal modulo. I confronti iniziali per scegliere il piano sono gratuiti: parliamo di obiettivi, disponibilità e del percorso più adatto.</p></div>
+ <div><span class="step-number">2</span><h3>Un piano per la tua realtà</h3><p>Costruiamo il lavoro attorno alla disciplina, agli obiettivi e al tempo che puoi dedicare all’allenamento, online oppure in presenza a Cuneo.</p></div>
+ <div><span class="step-number">3</span><h3>Restiamo in contatto</h3><p>Il confronto continua durante il percorso. Dati, sensazioni e difficoltà ci aiutano a capire cosa funziona e cosa va adattato.</p></div>
  </div></div></section>
-<section id="faq" class="section alt"><div class="container faq-container"><p class="eyebrow">Prima di iniziare</p><h2>Domande frequenti</h2>
+<section id="faq" class="section alt"><div class="container faq-container"><h2>Domande frequenti</h2>
  <details><summary>Posso essere seguito anche online?</summary><p>Sì. Coaching ciclismo, coaching corsa e personal training sono disponibili sia online sia in presenza a Cuneo. Nel primo confronto scegliamo la modalità adatta.</p></details>
  <details><summary>Il primo contatto è gratuito?</summary><p>Sì. Il primo contatto avviene via email e i successivi confronti per scegliere il piano sono gratuiti. Contattarmi non ti obbliga ad acquistare un percorso.</p></details>
  <details><summary>Quali strumenti mi servono per ciclismo e corsa?</summary><p>Per i percorsi endurance lo strumento minimo richiesto è una fascia cardio. Nel ciclismo il misuratore di potenza è consigliato, ma non obbligatorio. Per il personal training gli strumenti vengono concordati in base al contesto.</p></details>

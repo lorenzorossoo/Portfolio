@@ -1,7 +1,7 @@
 title: Rouge Lab
 description: "Lorenzo Rosso, chinesiologo a Cuneo e online: coaching ciclismo e corsa, personal training e programmi di forza evidence-based."
-baseurl: "/Portfolio"
-url: "https://lorenzorossoo.github.io"
+baseurl: ""
+url: "https://rougelab.it"
 
 markdown: kramdown
 
